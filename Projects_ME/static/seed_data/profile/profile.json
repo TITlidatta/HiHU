@@ -1,0 +1,32 @@
+{
+  "name": "Meera Iyer",
+  "role": "Programme Manager",
+  "organization": "Lumora Systems",
+  "location": "Bengaluru, India",
+  "timezone": "Asia/Kolkata",
+  "locale": "en-IN",
+  "working_hours": {
+    "start": "09:30",
+    "end": "18:30",
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ]
+  },
+  "languages": [
+    "English",
+    "Hindi",
+    "Tamil"
+  ],
+  "preferences": {
+    "answer_length": "short",
+    "no_meetings": [
+      "Fri afternoon"
+    ]
+  },
+  "email": "meera.iyer@lumora.example",
+  "phone": "+91 98450 11223"
+}

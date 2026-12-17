@@ -1,0 +1,10 @@
+{
+  "id": "conv-routine-2",
+  "started_at": "2026-03-03T18:00:00+05:30",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Change the Friday routine: instead of a fixed day, run it whenever a new file lands in the inbox folder, and ask me before saving anything."
+    }
+  ]
+}

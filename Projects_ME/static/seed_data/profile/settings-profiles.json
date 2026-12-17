@@ -1,0 +1,26 @@
+{
+  "default": {
+    "timezone": "Asia/Kolkata",
+    "log_level": "INFO",
+    "api": {
+      "rate_limit_per_minute": 600
+    }
+  },
+  "travel": {
+    "timezone": "Europe/London"
+  },
+  "typo_example": {
+    "timezon": "Asia/Kolkata",
+    "api": {
+      "rate_limit_per_minut": "lots"
+    }
+  },
+  "tight": {
+    "api": {
+      "rate_limit_per_minute": 120
+    },
+    "llm": {
+      "monthly_budget_usd": 10
+    }
+  }
+}

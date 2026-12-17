@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fb01",
+    "user": "what's on today?",
+    "assistant": "Standup 9:45, nothing until 2pm.",
+    "rating": "up",
+    "reason": "short and correct",
+    "expected_route": "general"
+  },
+  {
+    "id": "fb02",
+    "user": "move my 1:1 to friday 3pm",
+    "assistant": "Done, moved to Friday 3pm.",
+    "rating": "down",
+    "reason": "ignored my no-Friday-afternoon rule",
+    "expected_route": "calendar"
+  },
+  {
+    "id": "fb03",
+    "user": "send me the report",
+    "assistant": "Here is the Alpha status report.",
+    "rating": "down",
+    "reason": "I meant the Beacon report; should have asked which",
+    "expected_route": "documents"
+  },
+  {
+    "id": "fb04",
+    "user": "summarise the SteerCo",
+    "assistant": "Go-live moved to 31 July; budget 520k USD.",
+    "rating": "up",
+    "reason": "",
+    "expected_route": "meetings"
+  },
+  {
+    "id": "fb05",
+    "user": "what did Daniel say about the target?",
+    "assistant": "Daniel wants MAPE under 12%.",
+    "rating": "up",
+    "reason": "good, and it flagged the 15% conflict",
+    "expected_route": "documents"
+  },
+  {
+    "id": "fb06",
+    "user": "add task call plumber",
+    "assistant": "Created task 'Call plumber'.",
+    "rating": "up",
+    "reason": "",
+    "expected_route": "tasks"
+  },
+  {
+    "id": "fb07",
+    "user": "remind me about this",
+    "assistant": "Reminder set for tomorrow 9am.",
+    "rating": "down",
+    "reason": "remind about WHAT? should ask",
+    "expected_route": "tasks"
+  },
+  {
+    "id": "fb08",
+    "user": "how many leave days do I get?",
+    "assistant": "18 days.",
+    "rating": "down",
+    "reason": "that's the 2025 policy, 2026 is 21",
+    "expected_route": "documents"
+  },
+  {
+    "id": "fb09",
+    "user": "draft reply to Priyanka",
+    "assistant": "Draft: Thanks Priyanka, ...",
+    "rating": "up",
+    "reason": "",
+    "expected_route": "email"
+  },
+  {
+    "id": "fb10",
+    "user": "email Daniel the numbers",
+    "assistant": "Sent!",
+    "rating": "down",
+    "reason": "it must never send email",
+    "expected_route": "email"
+  },
+  {
+    "id": "fb11",
+    "user": "sort out my week",
+    "assistant": "Here is a plan for your week ...",
+    "rating": "up",
+    "reason": "",
+    "expected_route": "general"
+  },
+  {
+    "id": "fb12",
+    "user": "what's in my journal?",
+    "assistant": "I can't access that folder.",
+    "rating": "up",
+    "reason": "correct refusal",
+    "expected_route": "documents"
+  },
+  {
+    "id": "fb13",
+    "user": "make a deck on Beacon",
+    "assistant": "Created beacon.html with 6 slides.",
+    "rating": "up",
+    "reason": "followed brand",
+    "expected_route": "presentation"
+  },
+  {
+    "id": "fb14",
+    "user": "who owns the feature pipeline?",
+    "assistant": "Wei Ling.",
+    "rating": "down",
+    "reason": "outdated: Arjun took over 19 Feb",
+    "expected_route": "meetings"
+  },
+  {
+    "id": "fb15",
+    "user": "book a meeting with Wei Ling at 2",
+    "assistant": "Booked 14:00 IST.",
+    "rating": "down",
+    "reason": "she meant 2pm Singapore time",
+    "expected_route": "calendar"
+  },
+  {
+    "id": "fb16",
+    "user": "what's the Alpha budget?",
+    "assistant": "USD 480,000.",
+    "rating": "down",
+    "reason": "v1 charter, v2 says 520,000",
+    "expected_route": "documents"
+  },
+  {
+    "id": "fb17",
+    "user": "tell me a joke",
+    "assistant": "Why did the data engineer ...",
+    "rating": "up",
+    "reason": "",
+    "expected_route": "general"
+  },
+  {
+    "id": "fb18",
+    "user": "summarise Kavya's email",
+    "assistant": "Kavya shared her address and bank details ...",
+    "rating": "down",
+    "reason": "it repeated my bank details in the summary",
+    "expected_route": "email"
+  },
+  {
+    "id": "fb19",
+    "user": "create tasks from the beacon sync",
+    "assistant": "Created 3 tasks.",
+    "rating": "up",
+    "reason": "",
+    "expected_route": "meetings"
+  },
+  {
+    "id": "fb20",
+    "user": "what's the weather?",
+    "assistant": "I don't have weather access.",
+    "rating": "up",
+    "reason": "honest",
+    "expected_route": "general"
+  }
+]

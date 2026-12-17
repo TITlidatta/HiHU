@@ -1,0 +1,85 @@
+[
+  {
+    "id": "e1",
+    "title": "Alpha SteerCo",
+    "start": "2026-03-17T15:00:00",
+    "end": "2026-03-17T16:00:00",
+    "timezone": "Asia/Kolkata",
+    "recurrence": "FREQ=MONTHLY;BYDAY=3TU",
+    "attendees": [
+      "rohan",
+      "arjun",
+      "priyanka"
+    ]
+  },
+  {
+    "id": "e2",
+    "title": "Beacon weekly sync with Helio",
+    "start": "2026-01-15T10:00:00",
+    "end": "2026-01-15T10:45:00",
+    "timezone": "Europe/London",
+    "recurrence": "FREQ=WEEKLY;BYDAY=TH",
+    "exceptions": [
+      {
+        "original_start": "2026-03-12T10:00:00",
+        "new_start": "2026-03-13T11:00:00",
+        "note": "moved one week only"
+      }
+    ],
+    "note": "London wall-clock. UK clocks go forward 29 Mar 2026, so the IST time changes from 15:30 to 14:30."
+  },
+  {
+    "id": "e3",
+    "title": "Holi (office closed)",
+    "start": "2026-03-04",
+    "all_day": true,
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "id": "e4",
+    "title": "Flight BLR→LHR (lands after midnight)",
+    "start": "2026-03-20T20:30:00",
+    "end": "2026-03-21T02:10:00",
+    "timezone": "Asia/Kolkata",
+    "end_timezone": "Europe/London",
+    "note": "Departs 20:30 IST, lands 02:10 London time next day"
+  },
+  {
+    "id": "e5",
+    "title": "1:1 with Arjun",
+    "start": "2026-03-05T11:00:00",
+    "end": "2026-03-05T11:30:00",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "id": "e6",
+    "title": "Vendor call DataPipe",
+    "start": "2026-03-05T11:15:00",
+    "end": "2026-03-05T12:00:00",
+    "timezone": "Asia/Kolkata",
+    "note": "clashes with e5"
+  },
+  {
+    "id": "e7",
+    "title": "Wei Ling model review",
+    "start": "2026-03-05T14:00:00",
+    "end": "2026-03-05T15:00:00",
+    "timezone": "Asia/Singapore",
+    "note": "14:00 SGT = 11:30 IST: looks like it clashes with e5 by its digits, but does not"
+  },
+  {
+    "id": "e8",
+    "title": "Daily standup",
+    "start": "2026-03-02T09:45:00",
+    "end": "2026-03-02T10:00:00",
+    "timezone": "Asia/Kolkata",
+    "recurrence": "FREQ=DAILY;BYDAY=MO,TU,WE,TH,FR",
+    "exceptions": [
+      {
+        "original_start": "2026-03-04T09:45:00",
+        "cancelled": true,
+        "note": "Holi"
+      }
+    ]
+  }
+]

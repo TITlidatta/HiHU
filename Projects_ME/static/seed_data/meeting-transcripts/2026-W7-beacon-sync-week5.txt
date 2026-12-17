@@ -1,0 +1,10 @@
+Meeting: Beacon weekly sync (Helio Foods)
+Date: 2026-02-12 10:00 Europe/London
+Attendees: Meera Iyer, Daniel Okafor, Wei Ling Tan, Arjun Rao
+
+Meera: Status for week 5. Current MAPE on top 120 SKUs is 16.9%.
+Wei Ling: Wei Ling owns the feature pipeline.
+Daniel: festive season data for Holi is missing in the West region.
+Meera: Action: share the accuracy numbers with Daniel before Friday.
+Daniel: Can someone send the SKU coverage list?
+Arjun: I can look into it.

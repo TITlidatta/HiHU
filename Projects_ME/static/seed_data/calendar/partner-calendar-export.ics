@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PartnerCal//Export 3.1//EN
+BEGIN:VTIMEZONE
+TZID:Europe/London
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:helio-qbr-2026q1@partnercal.example
+DTSTART;TZID=Europe/London:20260326T090000
+DTEND;TZID=Europe/London:20260326T100000
+SUMMARY:Helio Foods QBR (Beacon)
+DESCRIPTION:Quarterly business review. Daniel to present pilot results.
+END:VEVENT
+BEGIN:VEVENT
+UID:helio-ops-weekly@partnercal.example
+DTSTART;TZID=Europe/London:20260302T160000
+DTEND;TZID=Europe/London:20260302T163000
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=8
+EXDATE;TZID=Europe/London:20260330T160000
+SUMMARY:Helio ops check-in
+END:VEVENT
+BEGIN:VEVENT
+UID:allday-offsite@partnercal.example
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260320
+SUMMARY:Helio supply-chain offsite (2 days)
+END:VEVENT
+BEGIN:VEVENT
+UID:broken-event@partnercal.example
+DTSTART:2026-03-40T25:00
+SUMMARY:Malformed date from the export tool
+END:VEVENT
+END:VCALENDAR

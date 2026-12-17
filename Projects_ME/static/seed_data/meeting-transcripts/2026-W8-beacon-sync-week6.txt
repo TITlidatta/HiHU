@@ -1,0 +1,10 @@
+Meeting: Beacon weekly sync (Helio Foods)
+Date: 2026-02-19 10:00 Europe/London
+Attendees: Meera Iyer, Daniel Okafor, Wei Ling Tan, Arjun Rao
+
+Meera: Status for week 6. Current MAPE on top 120 SKUs is 15.4%.
+Wei Ling: Handover: Arjun takes over the feature pipeline from Wei Ling.
+Daniel: board now wants under 12% MAPE. Meera: that's different from the charter's 15%.
+Meera: Action: share the accuracy numbers with Daniel before Friday.
+Daniel: Can someone send the SKU coverage list?
+Arjun: I can look into it.

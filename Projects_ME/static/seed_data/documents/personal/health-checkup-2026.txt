@@ -1,0 +1,4 @@
+Apollo Hospitals - Health checkup appointment
+Patient: Lakshmi Iyer (mother of Meera Iyer)
+Date: 12 March 2026, 08:00 (fasting). Tests: thyroid profile (TSH follow-up), HbA1c, lipid profile.
+Referring doctor note: hypothyroidism, on levothyroxine 50 mcg.

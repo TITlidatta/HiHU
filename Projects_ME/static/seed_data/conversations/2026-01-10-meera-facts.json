@@ -1,0 +1,18 @@
+{
+  "id": "conv-facts",
+  "started_at": "2026-01-10T12:00:00+05:30",
+  "messages": [
+    {
+      "role": "user",
+      "content": "FYI I report to Rohan now, not to Sunil."
+    },
+    {
+      "role": "user",
+      "content": "My sister Kavya lives in Pune."
+    },
+    {
+      "role": "user",
+      "content": "I'm vegetarian, book veg meals on flights."
+    }
+  ]
+}

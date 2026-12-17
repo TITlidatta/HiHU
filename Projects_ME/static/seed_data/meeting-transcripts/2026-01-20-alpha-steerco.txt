@@ -1,0 +1,13 @@
+Meeting: Alpha Steering Committee
+Date: 2026-01-20 15:00 IST
+Attendees: Meera Iyer, Rohan Mehta, Arjun Rao, Priyanka Shah
+
+[00:01] Meera: Welcome everyone. Agenda: migration status, budget, cutover date.
+[00:03] Arjun: Ingestion pipelines are 60% migrated. The remaining blocker is the legacy Hive jobs.
+[00:06] Rohan: We agreed the go-live stays 30 June. Decision: no scope change for phase one.
+[00:09] Priyanka: Budget is 480,000 USD and we're at 41% spend.
+[00:11] Meera: Arjun, can you own the Hive job inventory? By 31 January please.
+[00:12] Arjun: Yes, I'll have the inventory by 31 January.
+[00:15] Rohan: Someone should check the DataPipe contract renewal.
+[00:16] Meera: I'll sort that.
+[00:20] Priyanka: Risk: parallel run might cost more than planned.

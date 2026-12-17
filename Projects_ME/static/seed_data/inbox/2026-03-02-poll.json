@@ -1,0 +1,11 @@
+{
+  "question": "Team offsite location?",
+  "options": [
+    "Coorg",
+    "Goa"
+  ],
+  "votes": {
+    "Coorg": 7,
+    "Goa": 5
+  }
+}

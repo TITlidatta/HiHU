@@ -1,0 +1,14 @@
+{
+  "id": "conv-routine",
+  "started_at": "2026-02-20T17:00:00+05:30",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Every Friday at 5pm, collect what changed in Alpha and Beacon this week, write a short status note, and save it in my workspace reports folder."
+    },
+    {
+      "role": "assistant",
+      "content": "I can set that up as a weekly routine."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "conv-morning",
+  "started_at": "2026-03-02T08:58:00+05:30",
+  "messages": [
+    {
+      "role": "user",
+      "content": "good morning! what's on today?"
+    },
+    {
+      "role": "assistant",
+      "content": "Morning Meera. Standup 9:45, then nothing until 2pm."
+    }
+  ]
+}

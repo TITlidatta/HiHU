@@ -1,0 +1,22 @@
+{
+  "subject": "Alpha budget revision",
+  "project": "alpha",
+  "messages": [
+    {
+      "from": "priyanka.shah@lumora.example",
+      "to": [
+        "meera.iyer@lumora.example"
+      ],
+      "date": "2026-02-26T10:12:00+05:30",
+      "body": "Hi Meera, finance approved the revised Alpha budget of USD 520,000 (up from 480,000) because of the parallel-run cost. Please update the charter and confirm go-live is now 31 July. Thanks, Priyanka"
+    },
+    {
+      "from": "meera.iyer@lumora.example",
+      "to": [
+        "priyanka.shah@lumora.example"
+      ],
+      "date": "2026-02-26T11:40:00+05:30",
+      "body": "Thanks! Will update the charter. Can you share the cost breakdown by Friday?"
+    }
+  ]
+}

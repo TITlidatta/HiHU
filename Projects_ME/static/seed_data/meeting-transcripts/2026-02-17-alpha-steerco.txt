@@ -1,0 +1,14 @@
+Meeting: Alpha Steering Committee
+Date: 2026-02-17 15:00 IST
+Attendees: Meera Iyer, Rohan Mehta, Arjun Rao, Priyanka Shah
+
+[00:01] Meera: Follow-ups from January. Arjun, the Hive inventory?
+[00:02] Arjun: Done, 214 jobs, 37 need rewriting.
+[00:05] Rohan: Given the rewrites, decision: go-live moves to 31 July.
+[00:07] Priyanka: That means the budget goes to 520,000 USD; I'll take it to finance.
+[00:09] Meera: The DataPipe renewal is still open, I haven't sorted it yet.
+[00:10] Rohan: Arjun, actually you take the DataPipe renewal, you know the volumes. End of month.
+[00:11] Arjun: OK, I'll take DataPipe by 28 February.
+[00:13] Priyanka: I'll send the parallel-run cost breakdown.
+[00:14] Arjun: And I will write the rollback plan.
+[00:16] Meera: Rohan, can you confirm the cutover weekend with ops? Rohan: yes, next week.

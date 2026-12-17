@@ -1,0 +1,84 @@
+# Continuous integration. No secrets are needed: every test uses a scripted model and a
+# temporary data directory. The optional live evaluation runs only on manual dispatch,
+# only when the repository has an ANTHROPIC_API_KEY secret.
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      live_eval:
+        description: "Run the live LLM evaluation and the release gate (spends API credit)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  lint-types:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv --python 3.12 && uv pip sync requirements.lock && uv pip install -e . --no-deps
+      - run: .venv/bin/ruff check src tests scripts
+      - run: .venv/bin/mypy src
+
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv --python 3.12 && uv pip sync requirements.lock && uv pip install -e . --no-deps
+      - name: pytest with coverage (minimum in pyproject.toml)
+        run: uv run --no-sync pytest --cov --cov-report=xml --cov-report=term
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coverage-${{ matrix.os }}
+          path: coverage.xml
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv --python 3.12 && uv pip sync requirements.lock && uv pip install -e . --no-deps
+      - name: no secrets in committed files
+        run: .venv/bin/python scripts/secret_scan.py
+      - name: dependency vulnerabilities (pip-audit) and inventory
+        run: .venv/bin/python scripts/dependency_report.py --audit
+      - name: build the package
+        run: uv build --wheel
+
+  live-eval:
+    # Manual only. Compares this commit with the accepted baseline kept in the repository
+    # (evaluation/baseline.json, saved with `lda eval show ID`); a significant regression fails.
+    if: github.event_name == 'workflow_dispatch' && inputs.live_eval
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      LDA_API_TOKEN: ci-eval-token-not-secret
+      LDA_DATA_DIR: ${{ runner.temp }}/lda
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv --python 3.12 && uv pip sync requirements.lock && uv pip install -e . --no-deps
+      - run: .venv/bin/lda init
+      - run: .venv/bin/lda eval llm --repeats 5 --label "ci ${{ github.sha }}" > eval.json
+      - run: .venv/bin/python -c "import json; print(json.load(open('eval.json'))['id'])" > eval_id.txt
+      - run: .venv/bin/lda eval show "$(cat eval_id.txt)" > candidate.json
+      - name: release gate against the accepted baseline
+        run: |
+          if [ -f evaluation/baseline.json ]; then .venv/bin/lda eval gate evaluation/baseline.json candidate.json;
+          else echo "No accepted baseline yet: review candidate.json and commit it as evaluation/baseline.json"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: llm-eval
+          path: candidate.json

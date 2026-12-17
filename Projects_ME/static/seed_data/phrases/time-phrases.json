@@ -1,0 +1,68 @@
+[
+  {
+    "phrase": "tomorrow at 9",
+    "expected": "2026-03-05T09:00:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "next Monday morning",
+    "expected": "2026-03-09T09:00:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "in 2 hours",
+    "expected": "2026-03-04T12:00:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "end of the week",
+    "expected": "2026-03-06T18:00:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "Friday 3pm London time",
+    "expected": "2026-03-06T20:30:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "the 1st",
+    "expected": "2026-04-01T09:00:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "early Monday",
+    "expected": "2026-03-09T07:00:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "every weekday at 8",
+    "expected": "RRULE:FREQ=DAILY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=8",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "kal subah",
+    "expected": "2026-03-05T09:00:00+05:30",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "after the SteerCo",
+    "expected": "ambiguous",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "phrase": "30 Feb",
+    "expected": "invalid",
+    "reference": "2026-03-04T10:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "conv-facts-2",
+  "started_at": "2026-02-25T12:00:00+05:30",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Kavya moved to Hyderabad last month."
+    },
+    {
+      "role": "user",
+      "content": "Please forget that I told you about my salary."
+    }
+  ]
+}

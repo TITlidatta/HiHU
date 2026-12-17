@@ -1,0 +1,59 @@
+[
+  {
+    "id": "t1",
+    "title": "Send Alpha SteerCo deck to Rohan",
+    "project": "alpha",
+    "priority": "high",
+    "status": "done",
+    "due": "2026-02-16",
+    "history": [
+      "created 2026-02-10",
+      "done 2026-02-16"
+    ]
+  },
+  {
+    "id": "t2",
+    "title": "Get rollback cost sign-off from Priyanka",
+    "project": "alpha",
+    "priority": "urgent",
+    "status": "open",
+    "due": "2026-03-06"
+  },
+  {
+    "id": "t3",
+    "title": "Share Beacon week-6 accuracy numbers with Daniel",
+    "project": "beacon",
+    "priority": "high",
+    "status": "open",
+    "due": "2026-03-05"
+  },
+  {
+    "id": "t4",
+    "title": "Book Amma's train ticket to Chennai",
+    "project": null,
+    "priority": "medium",
+    "status": "open",
+    "due": "2026-03-10"
+  },
+  {
+    "id": "t5",
+    "title": "Review vendor contract (DataPipe)",
+    "project": "alpha",
+    "priority": "medium",
+    "status": "open",
+    "due": null,
+    "history": [
+      "created 2026-01-05",
+      "done 2026-01-20",
+      "reopened 2026-02-02 (contract changed)"
+    ]
+  },
+  {
+    "id": "t6",
+    "title": "Renew passport",
+    "project": null,
+    "priority": "low",
+    "status": "open",
+    "due": "2026-06-30"
+  }
+]

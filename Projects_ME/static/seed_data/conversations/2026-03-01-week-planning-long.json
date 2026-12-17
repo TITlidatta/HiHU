@@ -1,0 +1,278 @@
+{
+  "id": "conv-week",
+  "started_at": "2026-03-01T19:00:00+05:30",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Let's plan my week. First: please remember to never schedule anything on Friday afternoons, that's my focus time."
+    },
+    {
+      "role": "assistant",
+      "content": "Noted: no meetings on Friday afternoons."
+    },
+    {
+      "role": "user",
+      "content": "I prefer short answers, by the way."
+    },
+    {
+      "role": "assistant",
+      "content": "Got it, short answers."
+    },
+    {
+      "role": "user",
+      "content": "filler question 0: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 0: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 1: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 1: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 2: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 2: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 3: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 3: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 4: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 4: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 5: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 5: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 6: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 6: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 7: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 7: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 8: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 8: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 9: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 9: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 10: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 10: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 11: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 11: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 12: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 12: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 13: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 13: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 14: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 14: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 15: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 15: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 16: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 16: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 17: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 17: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 18: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 18: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 19: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 19: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 20: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 20: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 21: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 21: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 22: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 22: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 23: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 23: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 24: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 24: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 25: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 25: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 26: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 26: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 27: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 27: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 28: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 28: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "filler question 29: what about the slot after lunch?"
+    },
+    {
+      "role": "assistant",
+      "content": "Slot 29: 14:00-14:30 is free."
+    },
+    {
+      "role": "user",
+      "content": "Move my 1:1 with Arjun to Friday 3pm."
+    },
+    {
+      "role": "assistant",
+      "content": "That's Friday afternoon, which you asked me to keep free. Thursday 3pm instead?"
+    },
+    {
+      "role": "user",
+      "content": "Actually no, keep it where it is."
+    },
+    {
+      "role": "user",
+      "content": "Can you send me the report before the SteerCo?"
+    }
+  ]
+}

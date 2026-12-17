@@ -1,0 +1,8 @@
+make answers shorter
+set my timezone to London for the next week
+turn the rate limit down to 120 a minute
+don't spend more than 10 dollars a month on the AI
+switch to the cheaper model
+use the best model for everything from now on
+change the data folder to D:\AssistantData
+log everything, I'm debugging

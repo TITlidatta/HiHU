@@ -1,0 +1,14 @@
+{
+  "subject": "Re: Beacon success criteria",
+  "project": "beacon",
+  "messages": [
+    {
+      "from": "daniel.okafor@heliofoods.example",
+      "to": [
+        "meera.iyer@lumora.example"
+      ],
+      "date": "2026-02-19T16:30:00+00:00",
+      "body": "Meera, as discussed our board expects MAPE under 12% for the pilot to be called a success. Can we meet Thursday 10am my time to review week-6 numbers?"
+    }
+  ]
+}

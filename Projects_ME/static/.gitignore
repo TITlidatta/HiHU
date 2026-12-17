@@ -1,0 +1,48 @@
+# --- Secrets: never commit ---------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+runtime_overrides.json
+
+# --- Local user data: never commit --------------------------------------------
+# The assistant's data directory (database, checkpoints, vectors, logs,
+# observability records, backups, exports) is created outside the repo by
+# default. These patterns protect against it being pointed inside the repo.
+data/
+.lda-data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+observability/
+logs/
+backups/
+exports/
+crash_reports/
+artifacts/generated/
+
+# --- Python / tooling ----------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# --- OS / editors ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

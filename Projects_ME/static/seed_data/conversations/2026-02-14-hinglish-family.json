@@ -1,0 +1,14 @@
+{
+  "id": "conv-family",
+  "started_at": "2026-02-14T21:10:00+05:30",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Amma ka checkup 12 March ko hai, Apollo hospital, 8 baje fasting. Remind me 11 March raat ko."
+    },
+    {
+      "role": "assistant",
+      "content": "Theek hai, 11 March 9pm reminder set kar dungi."
+    }
+  ]
+}

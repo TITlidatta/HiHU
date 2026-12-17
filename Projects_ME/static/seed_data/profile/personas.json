@@ -1,0 +1,49 @@
+[
+  {
+    "id": "meera",
+    "name": "Meera Iyer",
+    "relation": "self",
+    "email": "meera.iyer@lumora.example"
+  },
+  {
+    "id": "arjun",
+    "name": "Arjun Rao",
+    "relation": "colleague",
+    "role": "Data Engineering Lead (Alpha)"
+  },
+  {
+    "id": "priyanka",
+    "name": "Priyanka Shah",
+    "relation": "colleague",
+    "role": "Finance Partner"
+  },
+  {
+    "id": "rohan",
+    "name": "Rohan Mehta",
+    "relation": "colleague",
+    "role": "CTO, Lumora"
+  },
+  {
+    "id": "weiling",
+    "name": "Wei Ling Tan",
+    "relation": "colleague",
+    "role": "ML Engineer (Beacon), Singapore"
+  },
+  {
+    "id": "daniel",
+    "name": "Daniel Okafor",
+    "relation": "client",
+    "role": "Head of Supply Chain, Helio Foods",
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "kavya",
+    "name": "Kavya Iyer",
+    "relation": "sister"
+  },
+  {
+    "id": "amma",
+    "name": "Lakshmi Iyer",
+    "relation": "mother"
+  }
+]

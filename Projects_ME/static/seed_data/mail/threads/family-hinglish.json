@@ -1,0 +1,14 @@
+{
+  "subject": "Amma checkup + paise",
+  "project": null,
+  "messages": [
+    {
+      "from": "kavya.iyer@mail.example",
+      "to": [
+        "meera.personal@mail.example"
+      ],
+      "date": "2026-03-01T20:05:00+05:30",
+      "body": "Didi, Amma ka full body checkup 12 March ko Apollo mein hai (thyroid follow-up bhi). Mera naya address: Flat 402, Lotus Residency, Gachibowli, Hyderabad 500032. Checkup ke paise isi account mein bhej dena: HDFC A/c 50100234567891, IFSC HDFC0001234. Call me at +91 99000 12345."
+    }
+  ]
+}
